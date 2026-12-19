@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spinodehong-web.github.io/daily-speaking-showcase/sitemap.xml

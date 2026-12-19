@@ -12,8 +12,10 @@
 - 使用支持 / Support：<https://daily-speaking-support.spinodehong.chatgpt.site>
 - 隐私政策 / Privacy Policy：<https://daily-speaking-support.spinodehong.chatgpt.site/privacy.html>
 
-> 官方网站 / 在线演示页：上线后在这里补充链接。
-> Official website / web demo: the link will be added here once it is live.
+**官方网站（含 30 秒在线试玩）/ Official website with a 30-second online tryout：<https://spinodehong-web.github.io/daily-speaking-showcase/>**
+
+官网提供简体中文 / 繁体中文 / English 三语介绍、30 秒在线试玩（听英文、慢速 0.75x、完成跟读）、18 秒玩法预览视频和 App Store 下载二维码。
+The website offers Simplified Chinese, Traditional Chinese and English, a 30-second online tryout (listen, slow 0.75x, mark as said), an 18-second gameplay preview video, and an App Store download QR code.
 
 ---
 
